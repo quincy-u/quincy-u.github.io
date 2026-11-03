@@ -10,6 +10,7 @@
   poster: boxwam.jpg
   links:
     - { label: Project, url: "https://box-wam.github.io/" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2610.17526" }
     - { label: Code, url: "https://github.com/quincy-u/box-wam" }
 
 - key: egovla
