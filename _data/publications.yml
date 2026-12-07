@@ -1,6 +1,19 @@
 # Publications shown on the homepage, newest first.
 # `equal` lists authors marked as equal contribution.
 
+- key: pixel-code-policy
+  title: "Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations"
+  authors: [Hanxiao Jiang, Chenhao Hong, Qinxi Yu, Yuwen Gong, Shenlong Wang, Yunzhu Li]
+  equal: [Hanxiao Jiang, Chenhao Hong]
+  venue: arXiv
+  year: 2026
+  video: pixel-code-policy.mp4
+  poster: pixel-code-policy.jpg
+  links:
+    - { label: Project, url: "https://jianghanxiao.github.io/pixel-code-policy/" }
+    - { label: arXiv, url: "https://arxiv.org/abs/2611.40331" }
+    - { label: Code, url: "https://github.com/Jianghanxiao/pixel-code-policy-repo" }
+
 - key: boxwam
   title: "BoxWAM: Box Trajectories as Compact State Representations for World Action Models"
   authors: [Qinxi Yu, Wenzhou Ding, Gloria X. Wang, Albert J. Zhai, Shenlong Wang]
