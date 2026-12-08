@@ -4,7 +4,7 @@
 
 /* Palette from the Chainsaw Man vol. 1 cover: vermilion field, acid-lime
    splatter, mustard logo, deep-red numeral, heavy black ink. The colored
-   bands stay the same in both themes; only the paper sections flip. */
+   bands stay the same in light and dark mode; only the paper sections flip. */
 :root {
   --c-orange: #f6ae86;
   --c-orange-deep: #e04e24;
@@ -37,7 +37,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root {
     --paper: #12100f;
     --ink: #f1ede6;
     --ink-2: #bcb6ae;
@@ -49,18 +49,6 @@
     --red: #ff5a4c;
     color-scheme: dark;
   }
-}
-:root[data-theme="dark"] {
-  --paper: #12100f;
-  --ink: #f1ede6;
-  --ink-2: #bcb6ae;
-  --ink-3: #7d7770;
-  --rule: rgba(241, 237, 230, 0.13);
-  --tint: rgba(241, 237, 230, 0.05);
-  --panel: #f1ede6;
-  --accent: #ff6236;
-  --red: #ff5a4c;
-  color-scheme: dark;
 }
 
 /* Colored bands: re-scope the ink tokens so everything inside reads on them. */
@@ -180,7 +168,9 @@ video {
   font-family: var(--serif);
   font-size: 22px;
   opacity: 0;
-  transition: opacity 0.3s, color 0.2s;
+  transition:
+    opacity 0.3s,
+    color 0.2s;
 }
 .bar.is-scrolled .bar__name {
   opacity: 1;
@@ -191,34 +181,6 @@ video {
   gap: 24px;
   font-size: 14px;
   font-weight: 500;
-}
-
-.theme {
-  appearance: none;
-  border: 0;
-  background: transparent;
-  color: var(--ink);
-  width: 32px;
-  height: 32px;
-  margin-right: -6px;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  border-radius: 50%;
-}
-.theme:hover {
-  background: var(--tint);
-}
-.theme svg {
-  width: 17px;
-  height: 17px;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.5;
-}
-.theme svg path {
-  fill: currentColor;
-  stroke: none;
 }
 
 /* ---------- Intro ---------- */
@@ -267,7 +229,9 @@ h1 {
   padding: 5px 10px;
   background: var(--c-black);
   color: var(--c-paper);
-  transition: background-color 0.2s, color 0.2s;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
 }
 .intro__links a:hover {
   background: var(--c-yellow);
@@ -362,7 +326,9 @@ h1 {
   overflow: hidden;
   border: 1.5px solid var(--panel);
   background: var(--tint);
-  transition: box-shadow 0.2s, transform 0.2s;
+  transition:
+    box-shadow 0.2s,
+    transform 0.2s;
 }
 .pub:hover .pub__thumb {
   transform: translate(-2px, -2px);
