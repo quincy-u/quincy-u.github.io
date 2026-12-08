@@ -1,20 +1,6 @@
 (function () {
   "use strict";
 
-  var root = document.documentElement;
-
-  /* ---------- Theme ---------- */
-
-  var darkQuery = window.matchMedia("(prefers-color-scheme: dark)");
-  document.querySelector(".theme").addEventListener("click", function () {
-    var current = root.getAttribute("data-theme") || (darkQuery.matches ? "dark" : "light");
-    var next = current === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try {
-      localStorage.setItem("qy-theme", next);
-    } catch (e) {}
-  });
-
   /* ---------- Top bar: show name and divider once scrolled ---------- */
 
   var bar = document.querySelector(".bar");
